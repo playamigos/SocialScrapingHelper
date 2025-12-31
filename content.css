@@ -1,0 +1,51 @@
+.ig-saver-button {
+    margin-left: 20px;
+    padding: 5px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    border: none;
+    background-color: #efefef;
+    color: #000;
+    transition: all 0.2s;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+}
+
+.ig-saver-button:hover {
+    background-color: #dbdbdb;
+}
+
+.ig-saver-button.saved {
+    background-color: #0095f6;
+    color: #fff;
+}
+
+.ig-saver-button.saved:hover {
+    background-color: #1877f2;
+}
+
+#ig-saver-toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0,0,0,0.8);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    z-index: 9999;
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+}
+
+#ig-saver-toast.show {
+    opacity: 1;
+}

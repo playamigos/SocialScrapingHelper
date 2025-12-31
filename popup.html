@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>IG Saver</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>IG Profile Saver</h2>
+    
+    <div class="controls">
+      <label for="listSelector">Active List:</label>
+      <div class="row">
+        <select id="listSelector"></select>
+        <button id="createListBtn" title="Create New List">+</button>
+        <button id="deleteListBtn" title="Delete Current List">-</button>
+      </div>
+    </div>
+    
+    <div id="newListContainer" class="hidden">
+      <input type="text" id="newListName" placeholder="New List Name">
+      <button id="saveNewListBtn">Save</button>
+      <button id="cancelNewListBtn">Cancel</button>
+    </div>
+
+    <div class="actions">
+      <button id="copyBtn">Copy List to Clipboard</button>
+      <button id="clearListBtn" style="background-color: #ffdddd;">Clear List</button>
+    </div>
+
+    <div id="status"></div>
+
+    <h3>Saved Profiles (<span id="count">0</span>)</h3>
+    <ul id="linkList"></ul>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
